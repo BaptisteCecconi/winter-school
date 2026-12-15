@@ -24,7 +24,8 @@ We show how to discover the files and display the dynamic spectra using `maser-d
 
 ## 2. Loading a TFCat catalogue and filtering data
 We use a TFCat catalogue, published as a paper supplementary material in MASER's repository. This
-catalogue of features has been prepared from the Cassini/RPWS/HFR dataset Level "3E". 
+catalogue of features has been prepared from the Cassini/RPWS/HFR dataset Level "3E" (2 antenna 
+goniopolarimetric inversion). 
 
 We show how to discover the catalogue, the associated dataset, display the catalogue and the 
 Cassini/RPWS/HFR data, and then filter the data using the time-frequency polygons listed in the
